@@ -1,0 +1,5 @@
+homepage: https://trackd.one/en/docs/gtm/
+documentation: https://trackd.one/en/docs/gtm/
+versions:
+  - sha: fc8c411d3e06e7a8412da92d0c3f79474da73794
+    changeNotes: Initial release — load the trackd.one tracking script (Website ID, optional Web Vitals and heatmaps) and send custom events and revenue.
