@@ -1,5 +1,7 @@
 homepage: https://trackd.one/en/docs/gtm/
 documentation: https://trackd.one/en/docs/gtm/
 versions:
+  - sha: 3a95e81e21f269f8eae8ed084c54683b9c87f40f
+    changeNotes: Show the trackd.one logo in the template list (thumbnail moved to brand.thumbnail). No functional changes.
   - sha: fc8c411d3e06e7a8412da92d0c3f79474da73794
     changeNotes: Initial release — load the trackd.one tracking script (Website ID, optional Web Vitals and heatmaps) and send custom events and revenue.
